@@ -1,0 +1,17 @@
+{
+ "name": "rob4_f1_vla",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4241,
+ "chance": 0.8008,
+ "first10_loss": 0.79693,
+ "last10_loss": 0.09211,
+ "gpu_h": 0.113,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 10:39",
+ "notes": "F1 (Lv et al. 2025): understanding, foresight and action experts with one-way attention, foresight image built from coarse to fine scales, actions as inverse dynamics towards it. Workshop: the scales are regressed, not classified as residual tokens; open loop, normalised actions; with the images of other frames 0.9247 (information); 22.3 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
